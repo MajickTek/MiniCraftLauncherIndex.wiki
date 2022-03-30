@@ -16,3 +16,5 @@ Right now, the format appears as:
 ```
 
 And is subject to change. Right now changes to the format break earlier versions, and the [README](https://github.com/MajickTek/MiniCraftLauncher/blob/main/README.md) of the launcher will tell you the earliest version that works with the current format.
+
+An example of this file format is [release.xml](https://github.com/MajickTek/MiniCraftLauncherIndex/blob/main/release.xml).
