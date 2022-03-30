@@ -1,0 +1,1 @@
+The file [index.txt](https://github.com/MajickTek/MiniCraftLauncherIndex/blob/main/index.txt) in the repo is a file in Java's `.properties` format containing a list of all the index XML files in the repo.
