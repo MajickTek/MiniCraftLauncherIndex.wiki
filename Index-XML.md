@@ -5,7 +5,7 @@ Right now, the format appears as:
 ```XML
 <?xml version="1.0" encoding="UTF-8"?>
 <index><!--Root-->
-	<game name="MiniCraft+"><!--there can be multiple games in one file, right now the launcher doesn't separate these well-->
+	<game name="MiniCraft+"><!--there can be multiple games in one file.-->
 		<version number="0.0.3">https://example.com/game.jar</version>
 		<version number="0.0.2">https://example.com/game.jar</version>
 		<version number="0.0.1">https://example.com/game.jar</version>
